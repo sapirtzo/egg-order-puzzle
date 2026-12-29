@@ -9,7 +9,7 @@ I saw a similar mini-game in a mobile ad and built my own version to learn Unity
 
 
 
-https://github.com/user-attachments/assets/b0c5ccd6-8f55-42d4-a098-bc5f8c7acb54
+https://github.com/user-attachments/assets/da4b5dc0-45fd-4d1a-9610-157ec7f2ef4e
 
 
 
