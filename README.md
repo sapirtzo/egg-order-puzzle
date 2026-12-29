@@ -7,6 +7,12 @@ I saw a similar mini-game in a mobile ad and built my own version to learn Unity
 
 **Unity 6 (2D, URP) · C#**
 
+
+
+https://github.com/user-attachments/assets/b0c5ccd6-8f55-42d4-a098-bc5f8c7acb54
+
+
+
 ## Gameplay
 
 - **One or two players.** With two players, a wrong swap passes the turn.
